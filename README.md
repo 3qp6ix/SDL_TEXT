@@ -2,7 +2,7 @@
 
 A small C library for drawing bitmap font text with SDL2, with wrapping, clipping and centering.
 
-<img width="364" height="209" alt="image" src="https://github.com/user-attachments/assets/77894164-40df-41e6-aecc-2b9e3885db02" />
+<img width="587" height="387" alt="image" src="https://github.com/user-attachments/assets/038347c9-85ad-46e2-a069-9a6eca7dae6b" />
 
 ## Features
 - Load bitmap fonts from .txt file
